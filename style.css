@@ -1,0 +1,70 @@
+#box01{
+    display: block !important;
+   
+    background-color: aliceblue;
+   
+    text-align: center;
+    gap: 20px;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+    height: 100vh;
+    
+    
+    
+}
+/* companies */
+.box02 {
+    background-color: antiquewhite;
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); 
+    display: flex;
+    justify-content: space-between;
+    margin: 20px auto; 
+    font-size: 20px !important;
+    align-items: center;
+    align-content: center;
+}
+ button{
+    height: 30px;
+    width: 100px;
+    border-radius: 5px;
+    background-color: brown;
+    color: azure;
+
+
+}
+button:hover{
+    zoom:1.5;
+}
+/* department */
+.box03{
+    background-color: rgb(142, 246, 255);
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); 
+   
+    justify-content: space-between;
+    margin: 20px auto; 
+    font-size: 20px !important;
+    align-items: center;
+    align-content: center;
+    
+}
+/* <--employee--> */
+.box05{            
+    background-color: rgb(142, 255, 183);
+    width:100%;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5); 
+  
+    justify-content: space-between;
+    margin: 20px auto; 
+    font-size: 20px !important;
+    align-items: center;
+    align-content: center;
+}
